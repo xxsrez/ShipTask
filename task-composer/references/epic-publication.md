@@ -1,6 +1,6 @@
 # Epic publication для не-Astra
 
-Читай только для Epic при активной модели, отличной от `gpt-6-astra`.
+Читай только для Epic при активной модели, отличной от `gpt-6.3-astra`.
 Astra пишет native и не загружает этот provider contract.
 
 В остальных случаях примени sibling

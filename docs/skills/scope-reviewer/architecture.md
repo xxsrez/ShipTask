@@ -321,7 +321,7 @@ Strategic Outcome, формальную модель обязательств, �
 repairs, Requirements questions, risks/dependencies, review/human attention и
 readiness. Lens transcripts и process diary в draft не копируются.
 
-Затем coordinator проверяет active model. При Astra (`gpt-6-astra`) он не
+Затем coordinator проверяет active model. При Astra (`gpt-6.3-astra`) он не
 вызывает Strategic Explainer и формулирует native report. В остальных случаях
 он передаёт этот factual target text отдельному
 `$strategic-explainer:strategic-explainer` как explicit editing task с exact

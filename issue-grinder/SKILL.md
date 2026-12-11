@@ -130,7 +130,7 @@ facts, evidence и read-only anchors: не поручай им формулир�
 
 Перед обычным Task Manager comment, blocker-report без Goal и успешным финальным Goal comment
 полностью прочитай [Strategic Explainer routing](references/strategic-explainer.md)
-Если текущий доверенный контекст явно указывает Astra (`gpt-6-astra`), основной coordinator
+Если текущий доверенный контекст явно указывает Astra (`gpt-6.3-astra`), основной coordinator
 выбирает native writing и не вызывает Strategic Explainer; этот guard имеет
 приоритет над availability и сохранённым mode. В остальных случаях coordinator
 сам вызывает доступный semantic facade и не передаёт ему неподтверждённые факты

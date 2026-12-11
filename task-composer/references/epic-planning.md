@@ -6,7 +6,7 @@ refs остаются в [SKILL.md](../SKILL.md).
 Epic сохраняет problem, beneficiary, Strategic Outcome, отличимые Human
 Requirements/exact scope, Agent Plan, cross-cutting acceptance/non-goals и
 целостный вклад подзадач. Перед его созданием сначала проверь active model. При
-Astra (`gpt-6-astra`) Strategic Explainer не вызывай: problem-first description
+Astra (`gpt-6.3-astra`) Strategic Explainer не вызывай: problem-first description
 формулирует сам coordinator в native mode. В остальных случаях перед формулировкой Epic прочитай
 [publication contract](epic-publication.md). Native description проходит
 тот же factual и coverage gate.

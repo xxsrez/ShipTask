@@ -125,7 +125,7 @@ reads.
 
 Полностью прочитай [reporting contract](references/reporting.md). Сначала собери
 factual target из current snapshot и принятых findings, затем проверь active
-model. При Astra (`gpt-6-astra`) не вызывай Strategic Explainer: coordinator сам
+model. При Astra (`gpt-6.3-astra`) не вызывай Strategic Explainer: coordinator сам
 формулирует native report. В остальных случаях передай target отдельному
 `$strategic-explainer:strategic-explainer` как явную editing task с exact scope,
 языком и resolvable anchors. Не читай provider-internal contract и не передавай

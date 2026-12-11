@@ -78,7 +78,7 @@ deliverable частей, разных проверяемых результат
 Используй самую мелкую полезную hierarchy.
 
 Для Epic/подзадач прочитай [Epic planning](references/epic-planning.md).
-При Astra (`gpt-6-astra`) Strategic Explainer не вызывай: description native;
+При Astra (`gpt-6.3-astra`) Strategic Explainer не вызывай: description native;
 только не-Astra Epic требует связанный там publication contract.
 
 Strategic Outcome помогает выбирать реализацию и проверять связность, но не

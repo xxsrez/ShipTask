@@ -447,7 +447,7 @@ fresh model-forward smoke.
   missing selector и read/status/planning negative prompts;
 - на новых synthetic runs проверить Solo default для любого scope без получения
   основной модели/effort, явный выбор каждого режима и сохранение режима при resume;
-- при активной модели Astra (`gpt-6-astra`) для каждой автоматической
+- при активной модели Astra (`gpt-6.3-astra`) для каждой автоматической
   publication unit не вызывать Strategic Explainer и сформулировать native
   текст самой Astra, даже если provider установлен и предыдущий mode был
   `ordinary`;

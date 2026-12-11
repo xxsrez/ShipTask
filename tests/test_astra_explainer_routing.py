@@ -19,9 +19,9 @@ class AstraExplainerRoutingTest(unittest.TestCase):
         for path in surfaces:
             text = re.sub(r"\s+", " ", path.read_text(encoding="utf-8"))
             with self.subTest(path=path):
-                self.assertIn("gpt-6-astra", text)
+                self.assertIn("gpt-6.3-astra", text)
                 self.assertIn("native", text)
-                self.assertRegex(text, r"Astra[^.]{0,180}(?:не вызывает|не вызывай|без вызова)")
+                self.assertRegex(text, r"Astra(?:[^.]|\.(?=\d)){0,180}(?:не вызывает|не вызывай|без вызова)")
 
     def test_generic_skill_keeps_explicit_direct_request_exception(self) -> None:
         skill = (ROOT / "strategic-explainer" / "SKILL.md").read_text(

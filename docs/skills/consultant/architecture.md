@@ -20,7 +20,7 @@
 custom-agent механизм использует `~/.codex/agents/` или `.codex/agents/`, тогда
 как проверенный plugin manifest предоставляет skills, MCP и hooks. Поэтому
 пакет запускает встроенный `default` child через `collaboration.spawn_agent`:
-`model="gpt-6-astra"`, `reasoning_effort="medium"`, `fork_turns="none"`.
+`model="gpt-6.3-astra"`, `reasoning_effort="medium"`, `fork_turns="none"`.
 Фиксированные параметры входят в вызов инструмента; упоминание Astra в тексте
 без этих параметров не является реализацией профиля.
 

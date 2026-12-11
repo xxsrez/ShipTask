@@ -275,7 +275,7 @@ transport, известный до create scope не создаётся част
 ## 5. Strategic Explainer
 
 Перед созданием каждого Epic сначала проверь active model. При Astra
-(`gpt-6-astra`) Strategic Explainer не вызывай: coordinator формулирует
+(`gpt-6.3-astra`) Strategic Explainer не вызывай: coordinator формулирует
 problem-first description native. В остальных случаях описание составляется с
 помощью отдельно установленного `$strategic-explainer:strategic-explainer`.
 Каждый Epic description является отдельным publication unit. В не-Astra

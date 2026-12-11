@@ -43,7 +43,7 @@ Marketplace компилирует его как самостоятельный 
 adapter не получает provider reference.
 
 Автоматические вызывающие workflows делают model preflight до обращения к
-facade. При активной Astra (`gpt-6-astra`) они не создают semantic invocation и
+facade. При активной Astra (`gpt-6.3-astra`) они не создают semantic invocation и
 формулируют publication unit самостоятельно; это guard маршрутизации, а не
 изменение generic provider contract. Явный прямой запрос пользователя к
 `$strategic-explainer:strategic-explainer` по-прежнему проходит обычный facade.

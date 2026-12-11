@@ -26,7 +26,7 @@ Grinder на текущей модели без рабочей делегаци�
    Перед блокировкой Goal используй consultant.md: ведущая Astra разбирает
    ситуацию сама, остальные профили вызывают ограниченного советчика.
    Он не получает execution packet или право решить судьбу Goal. При активной
-   Astra (`gpt-6-astra`) routing выбирает native writing без вызова provider-а;
+   Astra (`gpt-6.3-astra`) routing выбирает native writing без вызова provider-а;
    в остальных случаях его отдельный provider-agent не входит в execution
    topology `Соло`, пока получает только publication request и не выполняет
    анализ, реализацию, тесты или review delivery scope. Coordinator сохраняет

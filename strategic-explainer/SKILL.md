@@ -12,7 +12,7 @@ skill. Методика улучшения текста принадлежит �
 
 ## Astra guard для автоматических вызовов
 
-Если активная модель — Astra (`gpt-6-astra`), этот skill не выбирается для
+Если активная модель — Astra (`gpt-6.3-astra`), этот skill не выбирается для
 автоматической или delegated publication unit: вызывающий coordinator должен
 сформулировать текст native сам и не запускать provider path. Явный прямой
 пользовательский запрос к `$strategic-explainer:strategic-explainer` остаётся

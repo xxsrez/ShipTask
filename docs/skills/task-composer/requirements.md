@@ -115,7 +115,7 @@ Tasks могут ссылаться на имя credential, secret store или 
 
 Problem-first описание каждого Epic в обычном режиме проходит sibling
 Strategic Explainer, который является opaque provider и не выбирает decomposition,
-metadata, writes или authority. При активной модели Astra (`gpt-6-astra`)
+metadata, writes или authority. При активной модели Astra (`gpt-6.3-astra`)
 Strategic Explainer для автоматического Epic create не вызывается: основной
 coordinator сам формулирует описание native. Это условие имеет приоритет над
 наличием provider-а. Task Composer остаётся ответственным за factual accuracy и

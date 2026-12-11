@@ -51,7 +51,7 @@ blocker или delivery loop. Worker narrative без primary evidence не ст
 
 ## Независимый редакторский проход
 
-Сначала проверь active model. При Astra (`gpt-6-astra`) не вызывай Strategic
+Сначала проверь active model. При Astra (`gpt-6.3-astra`) не вызывай Strategic
 Explainer: coordinator сам формулирует native report из factual target. В
 остальных случаях передай factual target отдельному
 `$strategic-explainer:strategic-explainer` как explicit editing task. Semantic
